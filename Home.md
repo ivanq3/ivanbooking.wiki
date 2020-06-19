@@ -5,6 +5,7 @@ Ionic 5 and Angular 9
 
 1) clone
 2) npm install
-3) ionic serve
+3) npm install -g @ionic/cli
+4) ionic serve
 
 You will need Your own GoogleMapsAPI key and FirebaseAPI key.
